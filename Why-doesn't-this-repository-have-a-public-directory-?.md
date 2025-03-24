@@ -1,0 +1,1 @@
+Public static content delivery from this Ruby on Rails application is disabled. Asset files are delivered via Cloudflare Workers, and public files are served through Amazon CloudFront.
